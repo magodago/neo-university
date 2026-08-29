@@ -10,7 +10,12 @@ Neo University es la escuela de formación de NEO Labs. Cursos online prácticos
 
 ## Cursos
 
-### Monta tu agencia de automatización con IA (NUEVO)
+### Automatiza tu negocio con IA (NUEVO)
+- URL: https://pymes.neolabs.me/
+- Descripción: para autónomos y pymes que quieren automatizar su negocio sin saber programar: citas que se agendan solas, clientes respondidos 24/7 por WhatsApp, facturas y recordatorios automáticos y tablero de control. Con n8n + IA.
+- Contenido: 4 módulos (diagnóstico, n8n aplicado a tu sector, asistente IA 24/7, medir y escalar), 20 lecciones, 5 plantillas n8n (citas automáticas, pedidos y consultas, facturas y recordatorios, asistente IA, tablero de control), checklist de diagnóstico, plantilla de base de conocimiento, plan de 30 días.
+
+### Monta tu agencia de automatización con IA
 - URL: https://agencia.neolabs.me/
 - Descripción: monta una agencia que vende automatización con IA a empresas. Detecta oportunidades, arma tu oferta, consigue clientes y cobra 500-800€ por proyecto.
 - Contenido: 4 módulos (el negocio, las herramientas, conseguir clientes, entregar y crecer), 20 lecciones, 5 plantillas n8n listas para vender, guiones de venta B2B, presupuesto y contrato, plan de 30 días al primer cliente.
@@ -20,11 +25,17 @@ Neo University es la escuela de formación de NEO Labs. Cursos online prácticos
 - Descripción: automatiza el trabajo de tu negocio con IA. Identifica tareas repetitivas, construye automatizaciones reales y ahorra horas cada semana.
 - Contenido: 4 módulos, 20 lecciones, auditoría independiente 8.3/10, plantillas y prompts listos para usar.
 
+## Blog
+- Cómo automatizar un negocio sin saber programar: https://university.neolabs.me/blog/automatizar-negocio-sin-programar.html
+- Cuánto cobra una agencia de automatización: https://university.neolabs.me/blog/cuanto-cobra-agencia-automatizacion.html
+- Qué es n8n (guía para principiantes): https://university.neolabs.me/blog/que-es-n8n-guia-principiantes.html
+- Curso de automatización con IA: https://university.neolabs.me/blog/curso-automatizacion-con-ia.html
+
 ## Preguntas frecuentes
 - ¿Qué incluye cada curso? 20 lecciones en vídeo con slides animadas, guías PDF, plantillas descargables y ejercicios guiados. Acceso inmediato y de por vida.
 - ¿Puedo pagar con tarjeta? Sí: PayPal, tarjeta (Visa, Mastercard, Amex) y Apple Pay. No necesitas cuenta PayPal para pagar con tarjeta.
 - ¿Necesito conocimientos previos? No. Los cursos empiezan desde cero, paso a paso.
-- ¿Para quién son? Para empresas que quieren automatizar su trabajo y para particulares que quieren montar una agencia de automatización.
+- ¿Para quién son? Para empresas que quieren automatizar su trabajo, autónomos y pymes que quieren automatizar su negocio, y particulares que quieren montar una agencia de automatización.
 
 ## Sitios relacionados
 - NEO Labs (negocio): https://neolabs.me
