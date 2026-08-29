@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://university.neolabs.me/llms.txt
+Sitemap: https://university.neolabs.me/sitemap.xml
