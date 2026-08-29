@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Neo University — Cursos de IA y automatización para negocios | NEO Labs</title>
+<meta name="description" content="Cursos online prácticos de IA y automatización aplicada a negocio: IA Operativa y Monta tu agencia de automatización con IA. Aprende de David Ortiz, experto en IA aplicada. 20 lecciones, plantillas descargables, acceso de por vida. 149€.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://university.neolabs.me/">
+<style>
+:root{--bg:#0a0a14;--bg2:#0f0f1c;--card:#131322;--line:#232338;--blue:#3d9bff;--pink:#ff4fd8;--orange:#ff9f43;--red:#ff0044;--text:#f2f3f7;--text2:#a2a5b8}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(10,10,20,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1100px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:19px;letter-spacing:.3px}
+.logo b{background:linear-gradient(90deg,var(--blue),var(--pink));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.nav-links{display:flex;gap:22px;font-size:14px;color:var(--text2)}
+.nav-links a{color:var(--text2);text-decoration:none;transition:.2s}
+.nav-links a:hover{color:var(--text)}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--blue),var(--pink));color:#0a0a14;font-weight:700;text-decoration:none;padding:13px 26px;border-radius:10px;font-size:15px;transition:.25s;cursor:pointer;border:none;font-family:inherit}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(61,155,255,.25)}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.hero{padding:150px 0 90px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(145deg,#10102a,#0a0a14);z-index:-2}
+.hero::after{content:'';position:absolute;top:-160px;right:-120px;width:560px;height:560px;background:radial-gradient(circle,rgba(61,155,255,.16),transparent 65%);z-index:-1}
+.kicker{font-size:12.5px;letter-spacing:2.5px;text-transform:uppercase;color:var(--blue);font-weight:700;margin-bottom:14px}
+h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(32px,5vw,52px);line-height:1.12;font-weight:700;letter-spacing:-1px}
+h1 .grad{background:linear-gradient(90deg,var(--blue),var(--pink),var(--orange));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p.sub{max-width:640px;margin:22px 0 32px;color:var(--text2);font-size:17px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:28px;margin-top:42px;flex-wrap:wrap;color:var(--text2);font-size:14px}
+.hero-meta b{color:var(--text);font-size:22px;font-family:'Space Grotesk',sans-serif;display:block}
+section{padding:80px 0}
+h2.sec{font-family:'Space Grotesk',sans-serif;font-size:clamp(26px,3.5vw,38px);line-height:1.2;font-weight:700;letter-spacing:-.5px;margin-bottom:14px}
+.sec-sub{color:var(--text2);font-size:16px;max-width:640px;margin-bottom:40px}
+.courses{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.course-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px;display:flex;flex-direction:column;gap:14px;transition:.3s;position:relative;overflow:hidden}
+.course-card:hover{transform:translateY(-4px);border-color:#3d3d5c;box-shadow:0 12px 40px rgba(0,0,0,.4)}
+.course-card .tag{position:absolute;top:18px;right:18px;font-size:11px;font-weight:700;letter-spacing:1px;padding:5px 10px;border-radius:20px;background:rgba(255,79,216,.12);color:var(--pink)}
+.course-card .tag.new{background:rgba(255,159,67,.12);color:var(--orange)}
+.course-card h3{font-family:'Space Grotesk',sans-serif;font-size:21px;font-weight:700;line-height:1.3}
+.course-card .desc{color:var(--text2);font-size:14.5px;flex:1}
+.course-card .facts{display:flex;flex-wrap:wrap;gap:8px}
+.course-card .fact{font-size:12px;color:var(--text2);border:1px solid var(--line);padding:4px 10px;border-radius:20px}
+.course-card .price{display:flex;align-items:baseline;gap:8px;margin-top:4px}
+.course-card .price b{font-family:'Space Grotesk',sans-serif;font-size:30px;color:var(--text)}
+.course-card .price span{color:var(--text2);font-size:13px;text-decoration:line-through}
+.course-card .btn{text-align:center;margin-top:6px}
+.course-card .soon{text-align:center;padding:13px;border:1px dashed var(--line);border-radius:10px;color:var(--text2);font-size:14px;margin-top:6px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.why-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.why-card .ico{font-size:24px;margin-bottom:10px}
+.why-card b{display:block;margin-bottom:6px;font-family:'Space Grotesk',sans-serif;font-size:16px}
+.why-card p{color:var(--text2);font-size:14px}
+.instructor{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:32px;display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap}
+.avatar{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--pink));display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;color:#0a0a14;flex-shrink:0}
+.instructor h3{font-family:'Space Grotesk',sans-serif;font-size:19px;margin-bottom:4px}
+.instructor .rol{color:var(--blue);font-size:13.5px;font-weight:600;margin-bottom:10px}
+.instructor p{color:var(--text2);font-size:14.5px;max-width:760px}
+.faq{max-width:780px;margin:0 auto}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin-bottom:12px}
+.faq summary{font-weight:600;font-size:15.5px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.faq summary::after{content:'+';font-size:20px;color:var(--blue)}
+.faq details[open] summary::after{content:'−'}
+.faq p{color:var(--text2);font-size:14.5px;margin-top:12px}
+.final{padding:90px 0;text-align:center;position:relative;overflow:hidden}
+.final::before{content:'';position:absolute;inset:0;background:linear-gradient(160deg,#13132e,#0a0a14);z-index:-2}
+.final h2{font-family:'Space Grotesk',sans-serif;font-size:clamp(26px,4vw,40px);font-weight:700;margin-bottom:16px}
+.final p{color:var(--text2);max-width:520px;margin:0 auto 30px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--text2);font-size:13px}
+.foot-in{max-width:1100px;margin:0 auto;padding:0 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+/* Modal */
+.modal{display:none;position:fixed;inset:0;z-index:100;background:rgba(5,5,12,.8);backdrop-filter:blur(6px);align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex}
+.modal-box{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:34px;width:min(440px,100%);position:relative;max-height:90vh;overflow-y:auto}
+.modal-box h3{font-family:'Space Grotesk',sans-serif;font-size:22px;margin-bottom:6px}
+.modal-box p{color:var(--text2);font-size:14px;margin-bottom:20px}
+.modal-close{position:absolute;top:14px;right:18px;background:none;border:none;color:var(--text2);font-size:24px;cursor:pointer}
+.modal-box label{display:block;font-size:13px;color:var(--text2);margin-bottom:6px}
+.modal-box input,.modal-box textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--text);font-size:14.5px;margin-bottom:16px;font-family:inherit}
+.modal-box input:focus,.modal-box textarea:focus{outline:none;border-color:var(--blue)}
+.modal-box .btn{width:100%}
+.ok{display:none;text-align:center;padding:20px 0}
+.ok b{display:block;font-size:34px;margin-bottom:10px}
+@media(max-width:640px){.nav-links{display:none}.hero{padding:120px 0 60px}.hero-meta{gap:18px}.instructor{padding:24px}}
+</style>
+</head>
+<body>
+
+<nav><div class="nav-in">
+  <div class="logo">NEO <b>UNIVERSITY</b></div>
+  <div class="nav-links"><a href="#cursos">Cursos</a><a href="#porque">Por qué</a><a href="#instructor">Instructor</a><a href="#faq">FAQ</a></div>
+  <a href="#" onclick="openModal();return false" class="btn" style="padding:9px 18px;font-size:13.5px">Tengo una duda</a>
+</div></nav>
+
+<div class="hero"><div class="wrap">
+  <div class="kicker">NEO Labs · Formación</div>
+  <h1>Formación que convierte la IA en <span class="grad">negocio real</span>.</h1>
+  <p class="sub">Cursos prácticos, sin humo, impartidos por alguien que aplica IA y automatización a diario. Aprende, monta y vende. Cada curso: 20 lecciones, plantillas descargables, acceso de por vida.</p>
+  <div class="hero-actions">
+    <a href="#cursos" class="btn">Ver los cursos</a>
+    <a href="#" onclick="openModal();return false" class="btn ghost">Hablar antes de comprar</a>
+  </div>
+  <div class="hero-meta">
+    <div><b>2</b>cursos publicados</div>
+    <div><b>40</b>lecciones en vídeo</div>
+    <div><b>149€</b>por curso, sin sorpresas</div>
+    <div><b>∞</b>acceso de por vida</div>
+  </div>
+</div></div>
+
+<section id="cursos"><div class="wrap">
+  <div class="kicker">Catálogo</div>
+  <h2 class="sec">Elige tu curso. Mismo precio, mismo nivel de exigencia.</h2>
+  <p class="sec-sub">Los dos cursos comparten el mismo método: lecciones cortas, ejercicios reales, plantillas listas para usar. Sin relleno, sin promesas vacías.</p>
+  <div class="courses">
+
+    <div class="course-card">
+      <span class="tag new">Nuevo</span>
+      <h3>Monta tu agencia de automatización con IA</h3>
+      <p class="desc">Monta una agencia que vende automatización con IA a empresas. Detecta oportunidades, arma tu oferta, consigue clientes y cobra 500–800€ por proyecto. Con 5 plantillas n8n listas para vender.</p>
+      <div class="facts"><span class="fact">4 módulos</span><span class="fact">20 lecciones</span><span class="fact">5 plantillas n8n</span><span class="fact">Plan de 30 días</span></div>
+      <div class="price"><b>149€</b><span>199€</span></div>
+      <a href="https://agencia.neolabs.me" class="btn">Ver el curso</a>
+    </div>
+
+    <div class="course-card">
+      <span class="tag">Publicado</span>
+      <h3>IA Operativa</h3>
+      <p class="desc">Automatiza el trabajo de tu negocio con IA: aprende a identificar tareas repetitivas, construir automatizaciones reales y ahorrar horas cada semana. Auditoría independiente: 8.3/10.</p>
+      <div class="facts"><span class="fact">4 módulos</span><span class="fact">20 lecciones</span><span class="fact">Auditado 8.3/10</span><span class="fact">+15 años de experiencia</span></div>
+      <div class="price"><b>149€</b><span>199€</span></div>
+      <a href="https://curso.neolabs.me" class="btn">Ver el curso</a>
+    </div>
+
+    <div class="course-card">
+      <span class="tag" style="background:rgba(255,255,255,.06);color:var(--text2)">Próximamente</span>
+      <h3>Tu próximo curso</h3>
+      <p class="desc">Estamos construyendo el siguiente curso de la universidad. Si quieres saber primero cuando salga, déjanos tu contacto y te avisamos.</p>
+      <div class="facts"><span class="fact">En producción</span><span class="fact">Acceso anticipado</span></div>
+      <div class="course-card .soon" style="padding:13px;border:1px dashed var(--line);border-radius:10px;color:var(--text2);font-size:14px;margin-top:6px;text-align:center">Avísame cuando salga</div>
+    </div>
+
+  </div>
+</div></section>
+
+<section id="porque" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <div class="kicker">Por qué Neo University</div>
+  <h2 class="sec">No es teoría. Es método.</h2>
+  <p class="sec-sub">Cada curso se construye con el mismo estándar: lo que funciona de verdad, explicado paso a paso.</p>
+  <div class="why">
+    <div class="why-card"><div class="ico">🎯</div><b>Enfocado a resultados</b><p>Cada lección termina con ejercicio y checklist. Sabes exactamente qué hacer cuando acabas.</p></div>
+    <div class="why-card"><div class="ico">📦</div><b>Plantillas reales</b><p>No reinventas nada: workflows, guiones y documentos listos para tu negocio.</p></div>
+    <div class="why-card"><div class="ico">♾️</div><b>Acceso de por vida</b><p>Compras una vez, entras hoy, y las actualizaciones futuras son tuyas.</p></div>
+    <div class="why-card"><div class="ico">🧠</div><b>IA aplicada, no humo</b><p>Aprende de alguien que lleva años aplicando IA y automatización en empresas reales.</p></div>
+  </div>
+</div></section>
+
+<section id="instructor"><div class="wrap">
+  <div class="kicker">Quién te lo enseña</div>
+  <h2 class="sec">Un instructor que lo hace a diario.</h2>
+  <div class="instructor">
+    <div class="avatar">DO</div>
+    <div>
+      <h3>David Ortiz</h3>
+      <div class="rol">Experto en IA Aplicada · Project Manager IT</div>
+      <p>Más de 15 años en tecnología, los últimos liderando proyectos de inteligencia artificial y automatización para una consultora tecnológica internacional. Ha visto de primera mano qué automatizaciones devuelven horas a los equipos — y cuáles son humo. Todos los cursos de Neo University siguen su método: directo, práctico, sin relleno.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="faq" style="background:var(--bg2);border-top:1px solid var(--line)"><div class="wrap">
+  <div class="kicker">Preguntas frecuentes</div>
+  <h2 class="sec" style="text-align:center">Antes de comprar, lo que quieras saber.</h2>
+  <div class="faq" style="margin-top:36px">
+    <details><summary>¿Qué incluye cada curso?</summary><p>Cada curso incluye 20 lecciones en vídeo con slides animadas, guías PDF de cada lección, plantillas descargables y ejercicios guiados. Acceso inmediato y de por vida, incluyendo actualizaciones futuras.</p></details>
+    <details><summary>¿Cuánto dura el acceso?</summary><p>De por vida. Compras hoy, entras hoy, y todas las actualizaciones futuras del curso son tuyas sin coste extra.</p></details>
+    <details><summary>¿Puedo pagar con tarjeta o solo PayPal?</summary><p>El pago es por PayPal, y acepta tarjeta (Visa, Mastercard, Amex), PayPal y Apple Pay. No necesitas cuenta de PayPal para pagar con tarjeta.</p></details>
+    <details><summary>¿Necesito conocimientos previos?</summary><p>No. Los cursos empiezan desde cero y avanzan paso a paso, con ejercicios guiados. Si sabes usar un ordenador, puedes hacerlo.</p></details>
+    <details><summary>¿Los cursos son para empresas o para particulares?</summary><p>Para ambos. IA Operativa te ayuda a automatizar tu propio negocio; el curso de agencia te enseña a vender automatización como servicio a otras empresas.</p></details>
+    <details><summary>¿Puedo comprar los dos cursos?</summary><p>Sí, y es la combinación más potente: primero automatizas tu negocio, luego montas la agencia que vende eso mismo. Ambos a 149€, con el mismo método.</p></details>
+  </div>
+</div></section>
+
+<div class="final"><div class="wrap">
+  <h2>Tu negocio no necesita más horas.<br>Necesita menos tareas repetitivas.</h2>
+  <p>Elige tu curso, entra hoy mismo y empieza a aplicar lo que aprendes desde la primera lección.</p>
+  <a href="#cursos" class="btn" style="padding:15px 34px;font-size:16px">Ver los cursos</a>
+</div></div>
+
+<footer><div class="foot-in">
+  <div>© 2026 NEO LABS · David Ortiz · Experto en IA Aplicada</div>
+  <div><a href="https://agencia.neolabs.me" style="color:var(--text2);text-decoration:none">Agencia con IA</a> · <a href="https://curso.neolabs.me" style="color:var(--text2);text-decoration:none">IA Operativa</a></div>
+</div></footer>
+
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <div id="formWrap">
+      <h3>Hablamos antes de comprar</h3>
+      <p>Cuéntanos qué necesitas y te respondemos hoy. Sin compromiso.</p>
+      <form id="leadForm">
+        <input type="hidden" name="_subject" value="Nuevo lead Neo University">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <label>Nombre</label>
+        <input type="text" name="Nombre" required>
+        <label>Email</label>
+        <input type="email" name="Email" required>
+        <label>Tu mensaje</label>
+        <textarea name="Mensaje" rows="4" required placeholder="¿Qué curso te interesa y qué necesitas?"></textarea>
+        <button type="submit" class="btn">Enviar mensaje</button>
+      </form>
+    </div>
+    <div class="ok" id="formOk"><b>✅</b>Mensaje enviado. Te respondemos hoy.</div>
+  </div>
+</div>
+
+<script>
+function openModal(){document.getElementById('modal').classList.add('open')}
+function closeModal(){document.getElementById('modal').classList.remove('open')}
+document.getElementById('modal').addEventListener('click',function(e){if(e.target===this)closeModal()});
+document.getElementById('leadForm').addEventListener('submit',async function(e){
+  e.preventDefault();
+  const fd=new FormData(this);
+  try{
+    await fetch('https://formsubmit.co/ajax/dortizs76@gmail.com',{method:'POST',body:fd,headers:{'Accept':'application/json'}});
+    document.getElementById('formWrap').style.display='none';
+    document.getElementById('formOk').style.display='block';
+    this.reset();
+    setTimeout(closeModal,2600);
+  }catch(err){alert('Error al enviar. Escríbenos a david@neolabs.me')}
+});
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollegeOrUniversity",
+  "name": "Neo University",
+  "alternateName": "Neo University · NEO Labs",
+  "url": "https://university.neolabs.me/",
+  "description": "Cursos online prácticos de IA y automatización aplicada a negocio: IA Operativa y Monta tu agencia de automatización con IA. 20 lecciones por curso, plantillas descargables, acceso de por vida, 149€.",
+  "founder": {"@type":"Person","name":"David Ortiz"},
+  "brand": {"@type":"Brand","name":"NEO Labs"},
+  "hasCourse": [
+    {"@type":"Course","name":"IA Operativa","url":"https://curso.neolabs.me/","provider":{"@type":"Organization","name":"Neo University"},"offers":{"@type":"Offer","price":"149","priceCurrency":"EUR","url":"https://www.paypal.com/ncp/payment/WW6E56BAJLD7N"}},
+    {"@type":"Course","name":"Monta tu agencia de automatización con IA","url":"https://agencia.neolabs.me/","provider":{"@type":"Organization","name":"Neo University"},"offers":{"@type":"Offer","price":"149","priceCurrency":"EUR","url":"https://www.paypal.com/ncp/payment/WW6E56BAJLD7N"}}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"¿Qué incluye cada curso?","acceptedAnswer":{"@type":"Answer","text":"Cada curso incluye 20 lecciones en vídeo con slides animadas, guías PDF de cada lección, plantillas descargables y ejercicios guiados. Acceso inmediato y de por vida, incluyendo actualizaciones futuras."}},
+    {"@type":"Question","name":"¿Cuánto dura el acceso?","acceptedAnswer":{"@type":"Answer","text":"De por vida. Compras hoy, entras hoy, y todas las actualizaciones futuras del curso son tuyas sin coste extra."}},
+    {"@type":"Question","name":"¿Puedo pagar con tarjeta o solo PayPal?","acceptedAnswer":{"@type":"Answer","text":"El pago es por PayPal, y acepta tarjeta (Visa, Mastercard, Amex), PayPal y Apple Pay. No necesitas cuenta de PayPal para pagar con tarjeta."}},
+    {"@type":"Question","name":"¿Necesito conocimientos previos?","acceptedAnswer":{"@type":"Answer","text":"No. Los cursos empiezan desde cero y avanzan paso a paso, con ejercicios guiados. Si sabes usar un ordenador, puedes hacerlo."}},
+    {"@type":"Question","name":"¿Los cursos son para empresas o para particulares?","acceptedAnswer":{"@type":"Answer","text":"Para ambos. IA Operativa te ayuda a automatizar tu propio negocio; el curso de agencia te enseña a vender automatización como servicio a otras empresas."}},
+    {"@type":"Question","name":"¿Puedo comprar los dos cursos?","acceptedAnswer":{"@type":"Answer","text":"Sí, y es la combinación más potente: primero automatizas tu negocio, luego montas la agencia que vende eso mismo. Ambos a 149€, con el mismo método."}}
+  ]
+}
+</script>
+
+</body>
+</html>
